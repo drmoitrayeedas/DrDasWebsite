@@ -104,13 +104,13 @@ publications: [
 publications: [
   {
     citation:
-      "Swaika, D., Das, M. (2026). Psychotherapeutic Interventions for Work-Related Stress: Pathways to Well-Being in the Modern Workplace. In: Gbadamosi, A., Kuzmanović, V. (eds) Auto-Psychology, Psychological Marketing, Well-Being, and the Workplace. Contributions to Management Science. Springer, Cham.",
+      "Swaika, D., Das, M. (April 2026). Psychotherapeutic Interventions for Work-Related Stress: Pathways to Well-Being in the Modern Workplace. In: Gbadamosi, A., Kuzmanović, V. (eds) Auto-Psychology, Psychological Marketing, Well-Being, and the Workplace. Contributions to Management Science. Springer, Cham.",
     url: "https://doi.org/10.1007/978-3-032-16348-6_4",
     linkLabel: "DOI",
   },
   {
     citation:
-      "Dedhia, A. M., Das, M., & Shah, M. (2026). Coping with burnout across cultures. In A. Gbadamosi & V. Kuzmanovic (Eds.), Auto-psychology, psychological marketing, well-being, and the workplace: Implications for theory and practice. Springer Nature Switzerland AG.",
+      "Dedhia, A. M., Das, M., & Shah, M. (April 2026). Coping with burnout across cultures. In A. Gbadamosi & V. Kuzmanovic (Eds.), Auto-psychology, psychological marketing, well-being, and the workplace: Implications for theory and practice. Springer Nature Switzerland AG.",
     url: "https://link.springer.com/chapter/10.1007/978-3-032-16348-6_6",
     linkLabel: "Chapter",
   },
@@ -126,7 +126,7 @@ publications: [
   },
   {
     citation:
-      "Borah, R., & Das, M. (in press). From profit to purpose: Exploring the psychosocial factors propelling ayahuasca consumption in business leaders in the West. In N. Pant (Ed.), Spiritual psychology: Conventional and modern approaches to well-being.",
+      "Borah, R., & Das, M. (2026). From profit to purpose: Exploring the psychosocial factors propelling ayahuasca use among business leaders in the West. In N. Pant (Ed.), Spiritual psychology: Conventional and modern approaches to well-being (pp. 319–332). Bentham Science Publishers.",
   },
   {
     citation:
@@ -138,7 +138,7 @@ publications: [
   },
   {
     citation:
-      "Shah, M., Shah, P., & Das, M. (2026). The psychosocial realities of juvenile offenders in India: A critical study of rehabilitation practices and legal safeguards under the Juvenile Justice Act. In M. A. Karim & Z. Parwez (Eds.), Child psychology and the law: Navigating juvenile justice in India. Urania Publishing House. (In press).",
+      "Shah, M., Shah, P., & Das, M. (August 2026). The psychosocial realities of juvenile offenders in India: A critical study of rehabilitation practices and legal safeguards under the Juvenile Justice Act. In M. A. Karim & Z. Parwez (Eds.), Child psychology and the law: Navigating juvenile justice in India (pp. 121–139). Urania Publishing House. ISBN: 978-93-5658-333-7.",
   },
   {
     citation:
@@ -229,6 +229,41 @@ publications: [
   title: "Conference Presentations",
   publications: [
   {
+    date: "January 20–22, 2027",
+    citation:
+      "Tools to teammates: Understanding AI companions as psychosocial actors at work",
+    authors: "Shah, M., & Das, M.",
+    type: "Conference presentation",
+    venue:
+      "EuroMed Academy Conference – Asia Chapter, Mumbai, India.",
+  },
+  {
+    date: "January 7–9, 2027",
+    citation:
+      "Front Desk to Fan Base: A Conceptual Model Linking Organisational Culture and Fan Psychology in Sports Organisations",
+    authors: "Shah, M., & Das, M.",
+    type: "Oral presentation",
+    venue: "INDAM Conference, IIM Sambalpur.",
+  },
+  {
+    date: "December 21–22, 2026",
+    citation:
+      "The Invisible Workplace: Understanding Workplace Loneliness, Belonging and Employee Well-being in Contemporary Organisations",
+    authors: "Pandey, A., Shah, M., & Das, M.",
+    type: "Upcoming conference presentation",
+    venue:
+      "2nd International Conference on Business Research and Innovation (BRAIN’26), organised by Netaji Subhas University of Technology (NSUT), New Delhi, in collaboration with the Central University of Technology, South Africa.",
+  },
+  {
+    date: "November 30–December 1, 2026",
+    citation:
+      "Rethinking Workforce Sustainability in the Age of Artificial Intelligence: A Scoping Review of AI-Mediated Work Systems",
+    authors: "Pandey, A., Shah, M., & Das, M.",
+    type: "Upcoming flash presentation",
+    venue:
+      "2nd International Conference: Work, Wages and Workforce, FLAME University, Pune, India.",
+  },
+  {
     date: "July 21, 2026",
     citation:
       "Evaluating the perceived utility of AI-tools among university students: A cross-sectional study",
@@ -269,7 +304,7 @@ publications: [
     citation:
       "AI mediated work systems: A review of psychological consequences, workplace wellbeing, and managerial decision making",
     authors: "Pandey, A., Shah, M., & Das, M.",
-    type: "Upcoming conference presentation",
+    type: "Oral presentation",
     venue:
       "IMC International Research Conference (IMC-IRC) 2026, Indian Institute of Management Lucknow, Noida Campus, Delhi NCR, India.",
   },
@@ -277,7 +312,7 @@ publications: [
     date: "September 18–19, 2026",
     citation: "AI paradox in management education: Capability or dependency?",
     authors: "Shah, M., & Das, M.",
-    type: "Upcoming conference presentation",
+    type: "Oral presentation",
     venue:
       "IMC International Research Conference (IMC-IRC) 2026, Indian Institute of Management Lucknow, Noida Campus, Delhi NCR, India.",
   },
@@ -625,7 +660,7 @@ publications: [
   {
     date: "2022",
     citation:
-      'We Rent Only to Families": Rental Housing and Singlehood in Indian Cities',
+      "We Rent Only to Families: Rental Housing and Singlehood in Indian Cities",
     authors: "Tripathi, A. & Das, M.",
     type: "Conference presentation",
     venue: "Web Conference on Law and Singlehood in India.",
@@ -680,1126 +715,1144 @@ publications: [
   },
 ],
   },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
   {
     id: "opinion-editorials",
     title: "Opinion Editorials",
     publications: [
-      {
-        citation:
-          "Pandey, A., & Das M (2026, July 23). When Adults Call It Wasted Time, Young People Call It Coping. Northeast Now.",
-        url: "https://www.nenow.in/opinion/when-adults-call-it-wasted-time-young-people-call-it-coping.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das M (2026, July 17). Swipe Right, Think Twice: What No One Tells You About Online Dating. Northeast Now.",
-        url: "https://nenow.in/opinion/swipe-right-think-twice-what-no-one-tells-you-about-online-dating.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., Das M & Shah., M (2026, June 30). When the Workplace Feels Emotionally Empty. Business Manager.",
-        url: "https://bmhrmagazine.com/when-the-workplace-feels-emotionally-empty/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das M (2026, June 30). Mental Health in the Age of Algorithms. Northeast Now.",
-        url: "https://nenow.in/opinion/mental-health-in-the-age-of-algorithms.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das M (2026, June 22). The Table by the Window: Why Cafe’s have become emotional support spaces for young adults. Northeast Now.",
-        url: "https://nenow.in/opinion/the-table-by-the-window-why-cafes-have-become-emotional-support-spaces-for-young-adults.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das M (2026, June 12). The silent heartbreak of outgrowing friends you still love. Northeast Now.",
-        url: "https://nenow.in/opinion/the-silent-heartbreak-of-outgrowing-friends-you-still-love.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2026, May 31). Dopamine stacking: Bio-hacking or bombarding? Northeast Now.",
-        url: "https://nenow.in/opinion/dopamine-stacking-bio-hacking-or-bombarding.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2026, May 29). Cockroach Janata Party: How humiliation is turning into collective identity. Northeast Now.",
-        url: "https://nenow.in/opinion/cockroach-janata-party-how-humiliation-is-turning-into-collective-identity.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das M (2026, July 10). Between Departures and Arrivals: Why Airports Feel Emotionally Significant. Northeast Now.",
-        url: "https://nenow.in/opinion/between-departures-and-arrivals-why-airports-feel-emotionally-significant.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Swaika, D., & Das, M. (2026, July 3). Beyond the joke: What the Rs 370 biryani row reveals. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-beyond-the-joke-what-the-rs-370-biryani-row-reveals",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2026, July 8). More than companionship: Why female friendships are essential to women’s emotional survival. Northeast Now.",
-        url: "https://nenow.in/opinion/more-than-companionship-why-female-friendships-are-essential-to-womens-emotional-survival.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Khanna, P., & Das, M. (2026, May 15). Jobless boom: The human cost of AI revolution. Northeast Now.",
-        url: "https://nenow.in/opinion/jobless-boom-the-human-cost-of-ai-revolution.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2026, May 13). Are employees really autonomous? Northeast Now.",
-        url: "https://nenow.in/article/opinion/are-employees-really-autonomous/506692",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2026, May 10). Banning the symptom: Boon or bane? Northeast Now.",
-        url: "https://nenow.in/opinion/banning-the-symptom-boon-or-bane.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Khurana, S., & Das, M. (2026, May 6). From trust to transaction. Northeast Now.",
-        url: "https://nenow.in/business/from-trust-to-transaction.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Malhotra, M., & Das, M. (2026, May 3). Redefining the “settled-down” individual. Northeast Now.",
-        url: "https://nenow.in/opinion/redefining-the-settled-down-individual.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Khanna, P., & Das, M. (2026, May 2). From ladders to lilypads: The Gen Z solution to stagnation. Northeast Now.",
-        url: "https://nenow.in/article/from-ladders-to-lilypads-the-gen-z-solution-to-stagnation.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Mantry, V., & Das, M. (2026, April 30). The lily pad life is a luxury, not a movement. Northeast Now.",
-        url: "https://nenow.in/opinion/the-lily-pad-life-is-a-luxury-not-a-movement.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2026, April 29). Fur and fear: The rise of safer companionships. Northeast Now.",
-        url: "https://nenow.in/article/fur-and-fear-the-rise-of-safer-companionships.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Berani, A., & Das, M. (2026, April 7). Cognitive contamination in the information age. Northeast Now.",
-        url: "https://nenow.in/opinion/cognitive-contamination-in-the-information-age.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Arora, S & Das, M.(2026, March 16). Can pain lead to strength? Psychologists explain the surprising power of post-traumatic growth. News18.",
-        url: "https://www.news18.com/lifestyle/health-and-fitness/can-pain-lead-to-strength-psychologists-explain-the-surprising-power-of-post-traumatic-growth-ksh-ws-el-9961833.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Chaudhary, S., & Das, M. (2026, March 15). When entry-level work disappears: Artificial intelligence and the fragile future of leadership. Northeast Now.",
-        url: "https://nenow.in/opinion/when-entry-level-work-disappears-artificial-intelligence-and-the-fragile-future-of-leadership.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Srivastava, R., Das, M., & Chaudhary, S. (2026, March 13). Gen Z dating: How emotional distance is a core element of today’s dating culture. Northeast Now.",
-        url: "https://nenow.in/opinion/gen-z-dating-how-emotional-distance-is-a-core-element-of-todays-dating-culture.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Khanna, P., Thombare, N., & Das, M. (2026, March 5). Are we empowering women, or just saying that we are? Northeast Now.",
-        url: "https://nenow.in/opinion/are-we-empowering-women-or-just-saying-that-we-are.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Chaudhari, S. R., Das, M., & Nibedita, B. (2026, February 28). Walking into the void: When even a penguin appears to withdraw. ETHRWorld.",
-        url: "https://hr.economictimes.indiatimes.com/news/workplace-4-0/workplace-ikigai/walking-into-the-void-when-even-a-penguin-appears-to-withdraw/128871354",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Khanna, P., & Das, M. (2026, February 19). The art of appearing productive. Northeast Now.",
-        url: "https://nenow.in/opinion/the-art-of-appearing-productive.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Srivastava, R., & Das, M. (2026, February 14). Union Budget 2026–27: Will a new NIMHANS bridge India’s mental health gap? Northeast Now.",
-        url: "https://nenow.in/north-east-news/assam/is-new-nimhans-enough-india-mental-health.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Kabra, V., & Das, M. (2026, February 11). Architecture of recovery: Why mental health facilities must treat design as medicine. Northeast Now.",
-        url: "https://nenow.in/opinion/architecture-of-recovery-why-mental-health-facilities-must-treat-design-as-medicine.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Mantry, V., & Das, M. (2026, February 6). Psycholinguistic shift: How therapy-speak rewires the modern soul. Northeast Now.",
-        url: "https://nenow.in/opinion/the-psycholinguistic-shift-how-therapy-speak-rewires-the-modern-soul.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Vaid, A., & Das, M. (2026, February 9). Before the breakdown: The case for preventive psychology. Northeast Now.",
-        url: "https://nenow.in/opinion/before-the-breakdown-the-case-for-preventive-psychology.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, K., & Das, M. (2026, January 31). Psychology of feeling unloved: Why it hurts so deeply and how it shapes us. Northeast Now.",
-        url: "https://nenow.in/opinion/when-love-ghosts-you.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, K., & Das, M. (2026, January 28). How do different cultures celebrate mistakes? What can children learn from “failing better”? Northeast Now.",
-        url: "https://nenow.in/opinion/how-do-different-cultures-celebrate-mistakes-what-can-children-learn-from-failing-better.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Ratnaparke, S. A. R., Das, M., & Chaudhary, S. (2026, January 25). India’s labour codes: Can reform be both pro-growth and pro-worker? Northeast Now.",
-        url: "https://nenow.in/opinion/indias-labour-codes-can-reform-be-both-pro-growth-and-pro-worker.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2026, January 24). Going nuclear: The downfall of joint families in India. Northeast Now.",
-        url: "https://nenow.in/entertainment/going-nuclear-the-downfall-of-joint-families-in-india.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shahane, S., & Das, M. (2026, January 21). Hurry sickness in digital age: How social media is rewiring our sense of time. Northeast Now.",
-        url: "https://nenow.in/opinion/hurry-sickness-in-digital-age-how-social-media-is-rewiring-our-sense-of-time.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Srivastava, R., & Das, M. (2026, January 19). Psychological safety in classrooms: Why feeling safe matters for student learning. Northeast Now.",
-        url: "https://nenow.in/opinion/psychological-safety-in-classrooms-why-feeling-safe-matters-for-student-learning.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Ratnapark, S. A. R. V., Das, M., & Chaudhary, S. (2026, January 12). Missing voices in India’s workplace well-being. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-missing-voices-in-indias-workplace-well-being",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2026, January 15). India’s labour transition: From abundance to capability. SightsIn Plus.",
-        url: "https://www.sightsinplus.com/insight/culture/indias-labour-transition-from-abundance-to-capability",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., Chaudhari, S., & Das, M. (2026, January 1). Holding it together: Why many men experience loneliness without talking about it. Northeast Now.",
-        url: "https://nenow.in/opinion/holding-it-together-why-many-men-experience-loneliness-without-talking-about-it.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, December 16). Logged in, burnt out: Insights into right to disconnect bill. Northeast Now.",
-        url: "https://nenow.in/opinion/logged-in-burnt-out-insights-into-the-right-to-disconnect-bill.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Khanna, P., & Das, M. (2025, December 3). Dark side of workplace surveillance: Why datafication needs digital empathy. Northeast Now.",
-        url: "https://nenow.in/opinion/dark-side-of-workplace-surveillance-why-datafication-needs-digital-empathy.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, December 2). Why India’s mental health helplines are failing: A deep dive into systemic gaps. Northeast Now.",
-        url: "https://nenow.in/opinion/why-indias-mental-health-helplines-are-failing-a-deep-dive-into-systemic-gaps",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, December 1). Dahi, Diyas, and Dopamine: How Traditional Rituals Support Mental Health and Mindfulness. Northeast Now.",
-        url: "https://nenow.in/opinion/dahi-diyas-and-dopamine-how-traditional-rituals-support-mental-health-and-mindfulness.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Chaudhari, S. R., & Das, M. (2025, December 1). Incubating GenZ managers. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-incubating-genz-managers",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Malhotra, M., & Das, M. (2025, November 30). Microshifting: New work trend transforming flexibility, productivity, and work-life balance. Northeast Now.",
-        url: "https://nenow.in/opinion/microshifting-new-work-trend-transforming-flexibility-productivity-and-work-life-balance.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, November 26). Laughing for longevity: How laughter clubs boost mental and physical health. Northeast Now.",
-        url: "https://nenow.in/opinion/laughing-for-longevity-how-laughter-clubs-boost-mental-and-physical-health.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2025, November 24). Quitting life at 9: What does it say about our mental health? India Today.",
-        url: "https://www.indiatoday.in/health/story/quitting-life-at-9-what-does-mental-health-student-suicide-india-2825051-2025-11-24",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Honrao, P., & Das, M. (2025, November 21). Why real stories matter: Lessons from Marathi films “Jogwa,” “Sairat,” and “Fandry”. Northeast Now.",
-        url: "https://nenow.in/opinion/why-real-stories-matter-lessons-from-marathi-films-jogwa-sairat-and-fandry.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Chaudhari, S., Das, M., Nibedita, B. (2025, November, 10). Job hugging and the psycho-economics of modern work. ETHR World.",
-        url: "https://hr.economictimes.indiatimes.com/news/workplace-4-0/talent-management/job-hugging-and-the-psycho-economics-of-modern-work-why-purpose-is-quietly-leaving-the-building/125230856",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M., & Tuteja, V. (2025, November 9). The badge of burnout: How India’s startup work culture is failing its young professionals. Northeast Now.",
-        url: "https://nenow.in/opinion/the-badge-of-burnout-how-indias-startup-work-culture-is-failing-its-young-professionals.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Kumar, S., & Das, M. (2025, November 1). The therapy generation: Living in the age of constant healing. Northeast Now.",
-        url: "https://nenow.in/opinion/the-therapy-generation-living-in-the-age-of-constant-healing.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Chaudhari, S. R., Das, M., Kumari, A., & Kadu, A. P. (2025, October 21). Is urbanization killing Northeast’s soul? The cost of the “city dream”. Northeast Now.",
-        url: "https://nenow.in/opinion/is-urbanization-killing-northeasts-soul-the-cost-of-the-city-dream.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M., & Chaudhari, S. R. (2025, October 12). Reclaiming the rush hour: Why flexible work gives employees their mornings back. Northeast Now.",
-        url: "https://nenow.in/opinion/reclaiming-the-rush-hour-why-flexible-work-gives-employees-their-mornings-back.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Swaika, D., & Das, M. (2025, October 10). Beyond self-care: Why your mental health is a collective responsibility. Northeast Now.",
-        url: "https://nenow.in/health/beyond-self-care-why-your-mental-health-is-a-collective-responsibility.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Malhotra, M., Arora, A., & Das, M. (2025, October 8). Solo dining in India: Why “table for one” is still a spectacle for women. Northeast Now.",
-        url: "https://nenow.in/opinion/solo-dining-in-india-why-table-for-one-is-still-a-spectacle-for-women.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shahane, S., & Das, M. (2025, October 6). Animal-assisted therapy for trauma survivors. Northeast Now.",
-        url: "https://nenow.in/opinion/animal-assisted-therapy-for-trauma-survivors.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, September 30). Cafes, parks, poetry nights: Gen-Z’s reinvention of third spaces. Northeast Now.",
-        url: "https://nenow.in/opinion/cafes-parks-poetry-nights-gen-zs-reinvention-of-third-spaces.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2025, September 21). Build teams for growth and innovation. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-build-teams-for-growth-and-innovation",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Khanna, P., & Das, M. (2025, August 6). Bedrotting or burnout? Blurred lines between rest and avoidance. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-bedrotting-or-burnout-blurred-lines-between-rest-and-avoidance",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Chandra, T., & Das, M. (2025, August 5). Rise of digital therapists: Can AI close India’s mental healthcare gap? Northeast Now.",
-        url: "https://nenow.in/opinion/rise-of-digital-therapists-can-ai-close-indias-mental-healthcare-gap.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Khanna, P., & Das, M. (2025, July 21). Beyond “once a month”: Understanding the full menstrual cycle. Northeast Now.",
-        url: "https://nenow.in/opinion/beyond-once-a-month-understanding-the-full-menstrual-cycle.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, July 1). The hidden global asset: Uncovering the power of cultural intelligence. Northeast Now.",
-        url: "https://nenow.in/opinion/the-hidden-global-asset-uncovering-the-power-of-cultural-intelligence.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Swaika, D., & Das, M. (2025, June 23). The weight of caring. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-the-weight-of-caring",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2025, June 22). Why people stop trying: The silent impact of unfair workplaces. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/why-people-stop-trying-the-silent-impact-of-unfair-workplaces",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Punjabi, S., & Das, M. (2025, June 21). The future of therapy: Is AI the answer for mental health? Northeast Now.",
-        url: "https://nenow.in/opinion/the-future-of-therapy-is-ai-the-answer-for-mental-health.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Arora, S., & Das, M. (2025, June 17). Digital exclusion: How “Chapri” and digital aesthetics reinforce caste hierarchies. Northeast Now.",
-        url: "https://nenow.in/opinion/digital-exclusion-how-chapri-and-digital-aesthetics-reinforce-caste-hierarchies.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2025, June 8). Lazy, entitled, or misunderstood? The Gen Z work ethic debate. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/lazy-entitled-or-misunderstood-the-gen-z-work-ethic-debate",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, May 26). Social media influencers & mental health: The hidden toll. Northeast Now.",
-        url: "https://nenow.in/opinion/social-media-influencers-mental-health-the-hidden-toll.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2025, May 15). JOMO: The joy of missing out and why it’s good for you. Northeast Now.",
-        url: "https://nenow.in/article/opinion/jomo-the-joy-of-missing-out-and-why-its-good-for-you/430790",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, May 11). Breaking tradition: Why single women are thriving and redefining relationships. Northeast Now.",
-        url: "https://nenow.in/article/opinion/breaking-tradition-why-single-women-are-thriving-and-redefining-relationships/429848",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, May 1). Role of male rage & misogyny in media. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/role-of-male-rage-misogyny-in-media",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., Yadav, N., & Das, M. (2025, April 27). Navigating emotional entanglements in workplaces. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/navigating-emotional-entanglements-in-workplaces",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Malik, A., & Das, M. (2025, April 24). Fauxductivity and desk bombing. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/fauxductivity-and-desk-bombing",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Kanchan, I., & Das, M. (2025, April 23). Beyond “leftover”: The rise of single women in India and fight against stigma. Northeast Now.",
-        url: "https://nenow.in/opinion/beyond-leftover-the-rise-of-single-women-in-india-and-fight-against-stigma.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Kapoor, P., & Das, M. (2025, April 20). AI in the workplace: How automation affects employee stress, skills, and job security. Northeast Now.",
-        url: "https://nenow.in/opinion/ai-in-the-workplace-how-automation-affects-employee-stress-skills-and-job-security.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, April 19). Doze dose: Resting for a younger brain. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/doze-dose-resting-for-a-younger-brain",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2025, April 18). Creating space: Supporting neurodivergent employees in the workplace. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/creating-space-supporting-neurodivergent-employees-in-workplace",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Grover, M., & Das, M. (2025, April 17). AI in mental health: Can chatbots truly support well-being? Northeast Now.",
-        url: "https://nenow.in/opinion/ai-in-mental-health-can-chatbots-truly-support-well-being.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Gupta, M., & Das, M. (2025, April 15). Beyond physical assault: How legal and social norms strip women of reproductive autonomy. Northeast Now.",
-        url: "https://nenow.in/opinion/beyond-physical-assault-how-legal-and-social-norms-strip-women-of-reproductive-autonomy.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2025, March 26). Micro-retirement is reshaping work and well-being. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-micro-retirement-is-reshaping-work-and-well-being",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Negi, K., & Das, M. (2025, March 25). Desk-bombing in workplace: Pros, cons, and how to manage it. Northeast Now.",
-        url: "https://nenow.in/opinion/desk-bombing-in-workplace-pros-cons-and-how-to-manage-it.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Talloo, R., & Das, M. (2025, March 23). Yo Yo Honey Singh: Open fight with bipolar disorder. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/yo-yo-honey-singh-open-fight-with-bipolar-disorder",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, March 22). Loneliness: A never-ending epidemic. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/loneliness-a-never-ending-epidemic",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2025, March 21). Revenge quitting: Why workers are retaliating & how to stop it. Northeast Now.",
-        url: "https://nenow.in/article/opinion/revenge-quitting-why-workers-are-retaliating-how-to-stop-it/418200",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Negi, K., & Das, M. (2025, March 20). Beyond the buzzword: Making DEI matter. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/beyond-the-buzzword-making-dei-matter",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Jain, S., & Das, M. (2025, March 16). Double duty: How digital workplace boosts (and burdens) moonlighting. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/double-duty-how-digital-workplace-boosts-and-burdens-moonlighting",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M., & Shah, K. (2025, March 15). Toxic productivity: Is hustle culture ruining your productivity? Northeast Now.",
-        url: "https://nenow.in/health/toxic-productivity-is-hustle-culture-ruining-your-productivity.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Malhotra, M., & Das, M. (2025, March 9). Life through rose-tinted glasses. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/life-through-rose-tinted-glasses",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, K., & Das, M. (2025, March 2). Why humour is our favourite coping mechanism. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/why-humour-is-our-favourite-coping-mechanism",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., & Das, M. (2025, February 28). The rise of conscious unbossing: Why Gen Z is redefining leadership. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/the-rise-of-conscious-unbossing-why-gen-z-is-redefining-leadership",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Mantry, V., & Das, M. (2025, February 27). Cultivate real connections. It works. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-cultivate-real-connections-it-works",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Malik, A., & Das, M. (2025, February 23). Smoke and mirrors: The rise of career catfishing in the age of digital deception. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/smoke-and-mirrors-the-rise-of-career-catfishing-in-the-age-of-digital-deception",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Behrani, A., & Das, M. (2025, February 20). Workplace dress codes: Yay or nay? The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/workplace-dress-codes-yay-or-nay",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Singh, A., & Das, M. (2025, February 19). Toxicity of body standards. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-toxicity-of-body-standards",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Kapoor, P., & Das, M. (2025, February 16). Dysmenorrhea: From folklore to pharmacy. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/dysmenorrhea-from-folklore-to-pharmacy",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Pandey, A., Kanchan, I., & Das, M. (2025, February 15). The rise of career catfishing among Gen Zs. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/the-rise-of-career-catfishing-among-gen-zs",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, February 11). Academic burnout, new standard of success. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-academic-burnout-new-standard-of-success",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, February 9). From awareness to action: SCARF’s 40th anniversary. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/from-awareness-to-action-scarfs-40th-anniversary",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Ratnaparke, S. A. R. V., & Das, M. (2025, February 7). A decades-old tale: Once a cartoon, always a cartoon! The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/a-decades-old-tale-once-a-cartoon-always-a-cartoon",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Gupta, M., & Das, M. (2025, January 31). The fame game: When the image replaces the individual. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/the-fame-game-when-the-image-replaces-the-individual",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Negi, K., & Das, M. (2025, January 19). Same sex? What’s that? Case for opening up marriage legalization in India. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/same-sex-whats-that-case-for-opening-up-marriage-legalization-in-india",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Nambiar, S., & Das, M. (2025, January 18). Rewind: 70 vs 90 hours workweek. Telangana Today.",
-        url: "https://telanganatoday.com/rewind-70-vs-90-hours-workweek",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., Arora, A., & Das, M. (2025, January 17). The education system uses inclusive language. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/the-education-system-uses-inclusive-language",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Khanna, P., & Das, M. (2025, January 17). The chaotic kernels of a popcorn brain. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-the-chaotic-kernels-of-a-popcorn-brain",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, M., & Das, M. (2025, January 12). Isolation to integration: Reimagining mental healthcare in India. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/isolation-to-integration-reimagining-mental-healthcare-in-india",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M., & Singh, A. (2025, January 5). The pill culture: Answer to modern-day problems. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/the-pill-culture-answer-to-modern-day-problems",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Mantry, V., & Das, M. (2024, November 17). Breaking the silence: The need for awareness and support for postpartum depression in India. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/breaking-the-silence-the-need-for-awareness-and-support-for-postpartum-depression-in-india",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Vemaraju, S., & Das, M. (2024, November 10). Navigating new normal: Future of work in post-pandemic world. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/navigating-new-normal-future-of-work-in-post-pandemic-world",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Singh, A., & Das, M. (2024, November 1). The new realities of work. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-the-new-realities-of-work",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Talloo, R., & Das, M. (2024, October 19). Mental healthcare in India. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/mental-healthcare-in-india",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Venugopal, R., & Das, M. (2024, October 10). Breaking the silence: The unspoken mental abuse of women at workplaces. The News Minute.",
-        url: "https://www.thenewsminute.com/voices/breaking-the-silence-the-unspoken-mental-abuse-of-women-at-workplaces",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Suri, T., & Das, M. (2024, October 6). Fostering employee well-being: The strategic impact of chief happiness officers. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/fostering-employee-well-being-the-strategic-impact-of-chief-happiness-officers",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Smitha, D., & Das, M. (2024, September 25). Redefining relationships. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-redefining-relationships",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, S., & Das, M. (2024, August 18). Love in the time of algorithms: India’s dating app saga. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/love-in-the-time-of-algorithms-indias-dating-app-saga",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Mehra, M., & Das, M. (2024, August 4). Awws of the paws: The case of pet-friendly workplaces. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/awws-of-the-paws-the-case-of-pet-friendly-workplaces",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Ponugoti, S., & Das, M. (2024, August 9). No baby onboard: The rising trend of child-free couples. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/no-baby-onboard-the-rising-trend-of-child-free-couples",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Dhillon, S., & Das, M. (2024, July 26). You don’t snooze, so you lose: Prioritizing sleep in the modern workplace. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/you-dont-snooze-so-you-lose-prioritizing-sleep-in-the-modern-workplace",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Deshmukh, I., & Das, M. (2024, July 14). The privilege of quiet quitting. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-the-privilege-of-quiet-quitting",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Garg, N., & Das, M. (2024, June 29). Post-pandemic investing: Risk or restraint. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/post-pandemic-investing-risk-or-restraint",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Deshpande, A., & Das, M. (2023, November 13). Caught in cancel culture. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-caught-in-cancel-culture",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M., & Devjani, B. (2023, November 16). Unraveling dark side of self-help culture. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/unraveling-dark-side-of-self-help-culture",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Malhotra, I., & Das, M. (2023, November 23). Rest is productive. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-rest-is-productive",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Natekar, K., & Das, M. (2023, November 25). Humanizing social media: Better late than never. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/humanizing-social-media-better-late-than-never",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, S., Tripathi, A., & Das, M. (2023, December 20). Normalise singlehood for women. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-normalise-singlehood-for-women",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Anand, A., & Das, M. (2023, December 28). Quest for perfection. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-quest-for-perfection",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Tripathi, A., & Das, M. (2023, November 8). Impact of implicit bias on classroom dynamics and educational equity. The Hindu.",
-        url: "https://www.thehindu.com/education/impact-of-implicit-bias-on-classroom-dynamics-and-educational-equity/article67506079.ece",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Suri, T., & Das, M. (2023, October 10). Making workplaces truly welcoming. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-making-workplaces-truly-welcoming",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Deshpande, A., & Das, M. (2023, October 26). The role of personality in leadership. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/the-role-of-personality-in-leadership",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Malhotra, I., & Das, M. (2023, October 26). The overlooked superpower. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-the-overlooked-superpower",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Malhotra, I., & Das, M. (2023). Perfectionism: A tunnel vision of life and work. Business Manager.",
-        url: "https://bmhrmagazine.com/perfectionism-a-tunnel-vision-of-life-and-work/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M., & Gupta, A. (2023, September 24). The many faces of liberal arts education. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/editorial/the-many-faces-of-liberal-arts-education",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, S., & Das, M. (2023, September 17). Rewind: The Kota conundrum. Telangana Today.",
-        url: "https://telanganatoday.com/rewind-the-kota-conundrum",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Suri, T., & Das, M. (2023, September 7). Going beyond micro-rewards. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-going-beyond-micro-rewards",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Asad, Z., & Das, M. (2023, August 21). Diabetology management: A psychological perspective. Business Manager.",
-        url: "https://bmhrmagazine.com/diabetology-management-a-psychological-perspective/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "George, L., & Das, M. (2023, August 15). Memes, minds, musings. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-memes-minds-musings",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "George, L., & Das, M. (2023, August 8). Psychological approach to cancer pain. Deccan Herald.",
-        url: "https://www.deccanherald.com/opinion/psychological-approach-to-cancer-pain-2637988",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Sethi, T., & Das, M. (2023, August 2). Disconnected in digital era. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-disconnected-in-digital-era",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2023, July 21). Social isolation and loneliness. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/social-isolation-and-loneliness",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Asad, Z., & Das, M. (2023, July 13). Lack of adherence to insulin medication in Type 1 diabetes mellitus patients: What’s causing it? Business Manager.",
-        url: "https://bmhrmagazine.com/lack-of-adherence-to-insulin-medication-in-type-1-diabetes-mellitus-patients-whats-causing-it/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Gupta, A., & Das, M. (2023, July 1). Act it out and be well. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-act-it-out-and-be-well",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M., & Swaika, D. (2023, June 1). The new normal: Lessons learnt for educators during COVID-19. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/the-new-normal-lessons-learnt-for-educators-during-covid-19",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Mundhra, C., & Das, M. (2023, June 7). Teach mental health in schools. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-teach-mental-health-in-schools",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Dedhia, A., & Das, M. (2023, June 3). Job burnout: A cultural perspective. Know Your Town.",
-        url: "https://knowyourtown.in/job-burnout-a-cultural-perspective/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Srivastava, K., & Das, M. (2023, May 10). Neurodiversity in the workplace. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-neurodiversity-in-the-workplace",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Dedhia, A., & Das, M. (2023, April 20). Beating job burnout. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-beating-job-burnout",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Thombare, N., Chaudhary, S. R., & Das, M. (2023). Ageism at workplace. Business Manager.",
-        url: "https://www.businessmanager.in/ageism-at-workplace/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Tripathi, A., & Das, M. (2023, April 6). Make room for single women. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-make-room-for-single-women",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Madhu, P., Tripathi, A., & Das, M. (2023, March 28). HEIs and student suicides. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-heis-and-student-suicides",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "George, L., & Das, M. (2023, March 6). Food for thought: Fat’s not all bad. Deccan Herald.",
-        url: "https://www.deccanherald.com/opinion/food-for-thought-fat-s-not-all-bad-1196338.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, S., & Das, M. (2023, February 28). Marx and unpaid internships. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-marx-and-unpaid-internships",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Chaudhary, S. R., & Das, M. (2023). Feeling lonely at work? You are not alone. Business Manager.",
-        url: "https://bmhrmagazine.com/feeling-lonely-at-work-you-are-not-alone/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Sheth, R., & Das, M. (2023, February 9). Craving coffee? Listen to it. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-craving-coffee-listen-to-it",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Chaudhary, S. R., & Das, M. (2022, November 30). Work calls or work creeps? Telangana Today.",
-        url: "https://telanganatoday.com/opinion-work-calls-or-work-creeps",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Srivatsav, M., Lalka, F., & Das, M. (2022, November 3). Silent screams behind metallic bars. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-silent-screams-behind-metallic-bars",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Lalka, F., & Das, M. (2022, October 14). Every day is Mental Health Day. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-every-day-is-mental-health-day",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2022, September 15). Time to revamp work culture as people opt for quiet quitting. Deccan Herald.",
-        url: "https://www.deccanherald.com/opinion/time-to-revamp-work-culture-as-people-opt-for-quiet-quitting-1145188.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Desai, V., & Das, M. (2022, August 23). Mental health ‘app’solutely matters. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-mental-health-appsolutely-matters",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M., & Verdia, S. (2022, July 18). Inclusive practices in Psychology imperative. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-inclusive-practices-in-psychology-imperative",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "George, L., & Das, M. (2022, July 7). Sleep: An underrated superhero. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/sleep-an-underrated-superhero",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Shah, S., & Das, M. (2022, May 30). Social media and trolling: The targeting of women. Deccan Herald.",
-        url: "https://www.deccanherald.com/opinion/social-media-and-trolling-the-targeting-of-women-1113588.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Goyal, M., & Das, M. (2022, May 12). Your identity is more than your job! Telangana Today.",
-        url: "https://telanganatoday.com/opinion-your-identity-is-more-than-your-job",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Desai, V., & Das, M. (2022, March 23). The dangers of romanticising mental illnesses. LiveWire.",
-        url: "https://livewire.thewire.in/health/the-dangers-of-romanticising-mental-illnesses/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M., & George, L. (2022, March 24). Mental health application and first aid in schools. Psychology India Magazine.",
-        url: "https://psychology.net.in/mental-health-application-and-first-aid-in-schools/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2022, February 19). Mental health: More than just a buzzword. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/mental-health-more-than-just-a-buzzword",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2022, February 8). Living amid mental health crisis. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-living-amid-mental-health-crisis",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2021, November 19). Why do we need a mental health policy at the workplace? People Matters.",
-        url: "https://www.peoplematters.in/article/employee-engagement/why-do-we-need-a-mental-health-policy-at-the-workplace-31673",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Goyal, M., & Das, M. (2021, October 15). Time to talk mental health. Telangana Today.",
-        url: "https://telanganatoday.com/opinion-time-to-talk-mental-health",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2021, July 21). Musical earworms and sleep. Deccan Herald.",
-        url: "https://www.deccanherald.com/opinion/musical-earworms-and-sleep-1011049.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2021, June 4). ‘Revenge bedtime procrastination’: The story of our lives. LiveWire.",
-        url: "https://livewire.thewire.in/out-and-about/revenge-bedtime-procrastination-the-story-of-our-lives/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2021, January 5). Covid-somnia. Business Manager.",
-        url: "https://bmhrmagazine.com/covid-somnia.php/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2021). Millennials Reshaping the Workspace. Business Manager.",
-        url: "https://www.businessmanager.in/millennials-reshaping-the-workplace.php",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2021, February 24). Dealing with mental-health challenges in 2021. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/dealing-with-mental-health-challenges-in-2021",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2021, May 1). Neither Depressed nor Flourished. The Sentinel.",
-        url: "https://www.sentinelassam.com/editorial/neither-depressed-nor-flourished-maybe-its-languishing-536356",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2021, February 27). Media and mental health. The Sentinel.",
-        url: "https://www.sentinelassam.com/more-news/life/media-and-mental-health",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2020, August 27). Why period leave is an empowering idea. Deccan Herald.",
-        url: "https://www.deccanherald.com/opinion/why-period-leave-is-an-empowering-idea",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2020, August 25). Domestic abuse and Covid-19: The rising cases of women fighting multiple battles. NorthEast Now.",
-        url: "https://nenow.in/opinion/domestic-abuse-and-covid-19-the-rising-cases-of-women-fighting-multiple-battles-2.html",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2020, May 9). ‘Compassion fatigue’ in times of COVID-19? People Matters.",
-        url: "https://www.peoplematters.in/blog/life-at-work/compassion-fatigue-in-times-of-covid-19-25616",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2020, April 18). Faking Wellness at Workplaces. People Matters.",
-        url: "https://www.peoplematters.in/blog/life-at-work/faking-wellness-at-workplace-25365",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2020, October 1). Period leaves: Yay or nay? Countercurrents.",
-        url: "https://countercurrents.org/2020/10/period-leaves-yay-or-nay/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2019, November 30). Why Are We Guilty of Taking a Break. People Matters.",
-        url: "https://www.peoplematters.in/article/life-at-work/why-are-we-guilty-of-taking-a-break-23912",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2019, September 28). How much are your employees sleeping? People Matters.",
-        url: "https://www.peoplematters.in/blog/others/how-much-are-your-employees-sleeping-23262",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2019, October 10). Sleep-deprived employees: Organizations must ensure work-life balance. People Matters.",
-        url: "https://www.peoplematters.in/article/wellness/sleep-deprived-employees-organizations-must-ensure-work-life-balance-16556",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2019, March 7). Understanding the role of trainers in empowering the employees. People Matters.",
-        url: "https://www.peoplematters.in/article/employee-engagement/understanding-the-role-of-trainers-in-empowering-the-employees-16125",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2017, October 23). The connection between ‘sleep’ and ‘leadership’. HRKatha.",
-        url: "https://www.hrkatha.com/opinion/the-connection-between-sleep-and-leadership/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2019, September 20). Why do we need the menstrual leave policy in India? Feminism in India.",
-        url: "https://feminisminindia.com/2019/09/20/need-menstrual-leave-policy-india/",
-        linkLabel: "Read article",
-      },
-      {
-        citation:
-          "Das, M. (2019, January 10). Sexism with Karan: Karan Johar and his misogynistic guests. Youth Ki Awaaz.",
-        url: "https://www.youthkiawaaz.com/2019/01/karan-johar-and-his-misogynistic-guests-sexism-with-karan/",
-        linkLabel: "Read article",
-      },
+     
+
+  {
+    citation: "Khanna, P., & Das, M (2026, Nov 14). The silent cost of India’s research boom on classrooms. The Hindu.",
+    url: "https://www.thehindu.com/education/the-silent-cost-of-indias-research-boom-on-classrooms/article71681561.ece",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M (2026, Nov 2). The Right to Dissent Is a Democratic Right. NorthEast Now.",
+    url: "https://nenow.in/opinion/the-right-to-dissent-is-a-democratic-right.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., Das M & Shah., M (2026, Oct 18). The Empty Dinner Table: The Psychology Behind The Disappearance of Family Meals. NorthEast Now.",
+    url: "https://m.nenow.in/article/opinion/the-empty-dinner-table-the-psychology-behind-the-disappearance-of-family-meals/543201",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., Das M & Shah., M (2026, October 25). Why Your Phone Has Become Your Morning Ritual. NorthEast Now.",
+    url: "https://nenow.in/opinion/why-your-phone-has-become-your-morning-ritual.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2026, October 20) The Vigilance Tax: Psychological Cost of an Unsafe World. Northeast Now.",
+    url: "https://nenow.in/opinion/the-vigilance-tax-psychological-cost-of-an-unsafe-world.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., Das M & Shah., M (2026, Oct 18). The Empty Dinner Table: The Psychology Behind The Disappearance of Family Meals. NorthEast Now.",
+    url: "https://m.nenow.in/article/opinion/the-empty-dinner-table-the-psychology-behind-the-disappearance-of-family-meals/543201",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Thombare, N., Shah, M., & Das, M.(2026, September 25). The 2026 bug fix:Permission to be imperfect. Northeast Now.",
+    url: "https://m.nenow.in/article/opinion/the-2026-bug-fix-permission-to-be-imperfect/538342",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Thombare, N., Shah, M., & Das, M.(2026, September 23). The Habit Problem: What Stalls Sustainability. Northeast Now.",
+    url: "https://m.nenow.in/article/opinion/the-habit-problem-what-stalls-sustainability/537838",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., Das M & Shah., M (2026, Oct 1). Why Losing Women is a Business Risk, Not Just a Gender Issue. Business Manager.",
+    url: "https://bmhrmagazine.com/why-losing-women-is-a-business-risk-not-just-a-gender-issue/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., Das M & Shah., M (2026, Sep 21). Are We Losing The Ability To Be Alone With Ourselves? North East Now.",
+    url: "https://nenow.in/opinion/are-we-losing-the-ability-to-be-alone-with-ourselves.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., Das M & Shah., M (2026, June 30). Single, Not Lonely: Rethinking Singlehood in India. North East Now.",
+    url: "https://nenow.in/opinion/single-not-lonely-rethinking-singlehood-in-india.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das M (2026, August 17). Comfort or Complication- The Rise of AI in Human Grieving. Northeast Now.",
+    url: "https://nenow.in/opinion/comfort-or-complication-the-rise-of-ai-in-human-grieving.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das M (2026, August 17). When Care Becomes Controversial: The Complex Politics of Menstrual Leave. Northeast Now.",
+    url: "https://nenow.in/opinion/when-care-becomes-controversial-the-complex-politics-of-menstrual-leave.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das M (2026, July 23). When Adults Call It Wasted Time, Young People Call It Coping. Northeast Now.",
+    url: "https://www.nenow.in/opinion/when-adults-call-it-wasted-time-young-people-call-it-coping.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das M (2026, July 17). Swipe Right, Think Twice: What No One Tells You About Online Dating. Northeast Now.",
+    url: "https://nenow.in/opinion/swipe-right-think-twice-what-no-one-tells-you-about-online-dating.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., Das M & Shah., M (2026, June 30). When the Workplace Feels Emotionally Empty. Business Manager.",
+    url: "https://bmhrmagazine.com/when-the-workplace-feels-emotionally-empty/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das M (2026, June 30). Mental Health in the Age of Algorithms. Northeast Now.",
+    url: "https://nenow.in/opinion/mental-health-in-the-age-of-algorithms.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das M (2026, June 22). The Table by the Window: Why Cafe’s have become emotional support spaces for young adults. Northeast Now.",
+    url: "https://nenow.in/opinion/the-table-by-the-window-why-cafes-have-become-emotional-support-spaces-for-young-adults.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das M (2026, June 12). The silent heartbreak of outgrowing friends you still love. Northeast Now.",
+    url: "https://nenow.in/opinion/the-silent-heartbreak-of-outgrowing-friends-you-still-love.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2026, May 31). Dopamine stacking: Bio-hacking or bombarding? Northeast Now.",
+    url: "https://nenow.in/opinion/dopamine-stacking-bio-hacking-or-bombarding.html",
+    linkLabel: "Read article",
+  },
+
+
+
+  {
+    citation: "Shah, M., & Das, M. (2026, May 29). Cockroach Janata Party: How humiliation is turning into collective identity. Northeast Now.",
+    url: "https://nenow.in/opinion/cockroach-janata-party-how-humiliation-is-turning-into-collective-identity.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das M (2026, July 10). Between Departures and Arrivals: Why Airports Feel Emotionally Significant. Northeast Now.",
+    url: "https://nenow.in/opinion/between-departures-and-arrivals-why-airports-feel-emotionally-significant.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Swaika, D., & Das, M. (2026, July 3). Beyond the joke: What the Rs 370 biryani row reveals. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-beyond-the-joke-what-the-rs-370-biryani-row-reveals",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das, M. (2026, July 8). More than companionship: Why female friendships are essential to women’s emotional survival. Northeast Now.",
+    url: "https://nenow.in/opinion/more-than-companionship-why-female-friendships-are-essential-to-womens-emotional-survival.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Khanna, P., & Das, M. (2026, May 15). Jobless boom: The human cost of AI revolution. Northeast Now.",
+    url: "https://nenow.in/opinion/jobless-boom-the-human-cost-of-ai-revolution.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das, M. (2026, May 13). Are employees really autonomous? Northeast Now.",
+    url: "https://nenow.in/article/opinion/are-employees-really-autonomous/506692",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2026, May 10). Banning the symptom: Boon or bane? Northeast Now.",
+    url: "https://nenow.in/opinion/banning-the-symptom-boon-or-bane.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Khurana, S., & Das, M. (2026, May 6). From trust to transaction. Northeast Now.",
+    url: "https://nenow.in/business/from-trust-to-transaction.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Malhotra, M., & Das, M. (2026, May 3). Redefining the “settled-down” individual. Northeast Now.",
+    url: "https://nenow.in/opinion/redefining-the-settled-down-individual.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Khanna, P., & Das, M. (2026, May 2). From ladders to lilypads: The Gen Z solution to stagnation. Northeast Now.",
+    url: "https://nenow.in/article/from-ladders-to-lilypads-the-gen-z-solution-to-stagnation.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Mantry, V., & Das, M. (2026, April 30). The lily pad life is a luxury, not a movement. Northeast Now.",
+    url: "https://nenow.in/opinion/the-lily-pad-life-is-a-luxury-not-a-movement.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2026, April 29). Fur and fear: The rise of safer companionships. Northeast Now.",
+    url: "https://nenow.in/article/fur-and-fear-the-rise-of-safer-companionships.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Berani, A., & Das, M. (2026, April 7). Cognitive contamination in the information age. Northeast Now.",
+    url: "https://nenow.in/opinion/cognitive-contamination-in-the-information-age.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Arora, S & Das, M.(2026, March 16). Can pain lead to strength? Psychologists explain the surprising power of post-traumatic growth. News18.",
+    url: "https://www.news18.com/lifestyle/health-and-fitness/can-pain-lead-to-strength-psychologists-explain-the-surprising-power-of-post-traumatic-growth-ksh-ws-el-9961833.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Chaudhary, S., & Das, M. (2026, March 15). When entry-level work disappears: Artificial intelligence and the fragile future of leadership. Northeast Now.",
+    url: "https://nenow.in/opinion/when-entry-level-work-disappears-artificial-intelligence-and-the-fragile-future-of-leadership.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Srivastava, R., Das, M., & Chaudhary, S. (2026, March 13). Gen Z dating: How emotional distance is a core element of today’s dating culture. Northeast Now.",
+    url: "https://nenow.in/opinion/gen-z-dating-how-emotional-distance-is-a-core-element-of-todays-dating-culture.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Khanna, P., Thombare, N., & Das, M. (2026, March 5). Are we empowering women, or just saying that we are? Northeast Now.",
+    url: "https://nenow.in/opinion/are-we-empowering-women-or-just-saying-that-we-are.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Chaudhari, S. R., Das, M., & Nibedita, B. (2026, February 28). Walking into the void: When even a penguin appears to withdraw. ETHRWorld.",
+    url: "https://hr.economictimes.indiatimes.com/news/workplace-4-0/workplace-ikigai/walking-into-the-void-when-even-a-penguin-appears-to-withdraw/128871354",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Khanna, P., & Das, M. (2026, February 19). The art of appearing productive. Northeast Now.",
+    url: "https://nenow.in/opinion/the-art-of-appearing-productive.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Srivastava, R., & Das, M. (2026, February 14). Union Budget 2026–27: Will a new NIMHANS bridge India’s mental health gap? Northeast Now.",
+    url: "https://nenow.in/north-east-news/assam/is-new-nimhans-enough-india-mental-health.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Kabra, V., & Das, M. (2026, February 11). Architecture of recovery: Why mental health facilities must treat design as medicine. Northeast Now.",
+    url: "https://nenow.in/opinion/architecture-of-recovery-why-mental-health-facilities-must-treat-design-as-medicine.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Mantry, V., & Das, M. (2026, February 6). Psycholinguistic shift: How therapy-speak rewires the modern soul. Northeast Now.",
+    url: "https://nenow.in/opinion/the-psycholinguistic-shift-how-therapy-speak-rewires-the-modern-soul.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Vaid, A., & Das, M. (2026, February 9). Before the breakdown: The case for preventive psychology. Northeast Now.",
+    url: "https://nenow.in/opinion/before-the-breakdown-the-case-for-preventive-psychology.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, K., & Das, M. (2026, January 31). Psychology of feeling unloved: Why it hurts so deeply and how it shapes us. Northeast Now.",
+    url: "https://nenow.in/opinion/when-love-ghosts-you.html",
+    linkLabel: "Read article",
+  },
+
+
+  {
+    citation: "Shah, K., & Das, M. (2026, January 28). How do different cultures celebrate mistakes? What can children learn from “failing better”? Northeast Now.",
+    url: "https://nenow.in/opinion/how-do-different-cultures-celebrate-mistakes-what-can-children-learn-from-failing-better.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Ratnaparke, S. A. R., Das, M., & Chaudhary, S. (2026, January 25). India’s labour codes: Can reform be both pro-growth and pro-worker? Northeast Now.",
+    url: "https://nenow.in/opinion/indias-labour-codes-can-reform-be-both-pro-growth-and-pro-worker.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2026, January 24). Going nuclear: The downfall of joint families in India. Northeast Now.",
+    url: "https://nenow.in/entertainment/going-nuclear-the-downfall-of-joint-families-in-india.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shahane, S., & Das, M. (2026, January 21). Hurry sickness in digital age: How social media is rewiring our sense of time. Northeast Now.",
+    url: "https://nenow.in/opinion/hurry-sickness-in-digital-age-how-social-media-is-rewiring-our-sense-of-time.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Srivastava, R., & Das, M. (2026, January 19). Psychological safety in classrooms: Why feeling safe matters for student learning. Northeast Now.",
+    url: "https://nenow.in/opinion/psychological-safety-in-classrooms-why-feeling-safe-matters-for-student-learning.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Ratnapark, S. A. R. V., Das, M., & Chaudhary, S. (2026, January 12). Missing voices in India’s workplace well-being. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-missing-voices-in-indias-workplace-well-being",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2026, January 15). India’s labour transition: From abundance to capability. SightsIn Plus.",
+    url: "https://www.sightsinplus.com/insight/culture/indias-labour-transition-from-abundance-to-capability",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., Chaudhari, S., & Das, M. (2026, January 1). Holding it together: Why many men experience loneliness without talking about it. Northeast Now.",
+    url: "https://nenow.in/opinion/holding-it-together-why-many-men-experience-loneliness-without-talking-about-it.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Chaudhary, S., & Das, M. (2026, March 15). When entry-level work disappears: Artificial intelligence and the fragile future of leadership. Northeast Now.",
+    url: "https://nenow.in/opinion/when-entry-level-work-disappears-artificial-intelligence-and-the-fragile-future-of-leadership.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, December 16). Logged in, burnt out: Insights into right to disconnect bill. Northeast Now.",
+    url: "https://nenow.in/opinion/logged-in-burnt-out-insights-into-the-right-to-disconnect-bill.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Khanna, P., & Das, M. (2025, December 3). Dark side of workplace surveillance: Why datafication needs digital empathy. Northeast Now.",
+    url: "https://nenow.in/opinion/dark-side-of-workplace-surveillance-why-datafication-needs-digital-empathy.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, December 2). Why India’s mental health helplines are failing: A deep dive into systemic gaps. Northeast Now.",
+    url: "https://nenow.in/opinion/why-indias-mental-health-helplines-are-failing-a-deep-dive-into-systemic-gaps",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://hr.economictimes.indiatimes.com/news/hidden-fragility-of-friendly-workplaces-why-indian-leaders-must-rebuild-the-feedback-contract/126104696",
+    url: "https://hr.economictimes.indiatimes.com/news/hidden-fragility-of-friendly-workplaces-why-indian-leaders-must-rebuild-the-feedback-contract/126104696",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, December 1). Dahi, Diyas, and Dopamine: How Traditional Rituals Support Mental Health and Mindfulness. Northeast Now.",
+    url: "https://nenow.in/opinion/dahi-diyas-and-dopamine-how-traditional-rituals-support-mental-health-and-mindfulness.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Chaudhari, S. R., & Das, M. (2025, December 1). Incubating GenZ managers. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-incubating-genz-managers",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Malhotra, M., & Das, M. (2025, November 30). Microshifting: New work trend transforming flexibility, productivity, and work-life balance. Northeast Now.",
+    url: "https://nenow.in/opinion/microshifting-new-work-trend-transforming-flexibility-productivity-and-work-life-balance.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, November 26). Laughing for longevity: How laughter clubs boost mental and physical health. Northeast Now.",
+    url: "https://nenow.in/opinion/laughing-for-longevity-how-laughter-clubs-boost-mental-and-physical-health.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2025, November 24). Quitting life at 9: What does it say about our mental health? India Today.",
+    url: "https://www.indiatoday.in/health/story/quitting-life-at-9-what-does-mental-health-student-suicide-india-2825051-2025-11-24",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Honrao, P., & Das, M. (2025, November 21). Why real stories matter: Lessons from Marathi films “Jogwa,” “Sairat,” and “Fandry”. Northeast Now.",
+    url: "https://nenow.in/opinion/why-real-stories-matter-lessons-from-marathi-films-jogwa-sairat-and-fandry.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Chaudhari, S., Das, M., Nibedita, B. (2025, November, 10). Job hugging and the psycho-economics of modern work. ETHR World.",
+    url: "https://hr.economictimes.indiatimes.com/news/workplace-4-0/talent-management/job-hugging-and-the-psycho-economics-of-modern-work-why-purpose-is-quietly-leaving-the-building/125230856",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M., & Tuteja, V. (2025, November 9). The badge of burnout: How India’s startup work culture is failing its young professionals. Northeast Now.",
+    url: "https://nenow.in/opinion/the-badge-of-burnout-how-indias-startup-work-culture-is-failing-its-young-professionals.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Kumar, S., & Das, M. (2025, November 1). The therapy generation: Living in the age of constant healing. Northeast Now.",
+    url: "https://nenow.in/opinion/the-therapy-generation-living-in-the-age-of-constant-healing.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Smitha, D., & Das, M. (2024, May 9). Gender bias in healthcare. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-gender-bias-in-healthcare",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Chaudhari, S. R., Das, M., Kumari, A., & Kadu, A. P. (2025, October 21). Is urbanization killing Northeast’s soul? The cost of the “city dream”. Northeast Now.",
+    url: "https://nenow.in/opinion/is-urbanization-killing-northeasts-soul-the-cost-of-the-city-dream.html",
+    linkLabel: "Read article",
+  },
+
+
+
+  {
+    citation: "Das, M., & Chaudhari, S. R. (2025, October 12). Reclaiming the rush hour: Why flexible work gives employees their mornings back. Northeast Now.",
+    url: "https://nenow.in/opinion/reclaiming-the-rush-hour-why-flexible-work-gives-employees-their-mornings-back.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Malhotra, M., Arora, A., & Das, M. (2025, October 8). Solo dining in India: Why “table for one” is still a spectacle for women. Northeast Now.",
+    url: "https://nenow.in/opinion/solo-dining-in-india-why-table-for-one-is-still-a-spectacle-for-women.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Swaika, D., & Das, M. (2025, October 10). Beyond self-care: Why your mental health is a collective responsibility. Northeast Now.",
+    url: "https://nenow.in/health/beyond-self-care-why-your-mental-health-is-a-collective-responsibility.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shahane, S., & Das, M. (2025, October 6). Animal-assisted therapy for trauma survivors. Northeast Now.",
+    url: "https://nenow.in/opinion/animal-assisted-therapy-for-trauma-survivors.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, September 30). Cafes, parks, poetry nights: Gen-Z’s reinvention of third spaces. Northeast Now.",
+    url: "https://nenow.in/opinion/cafes-parks-poetry-nights-gen-zs-reinvention-of-third-spaces.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Khanna, P., & Das, M. (2025, July 21). Beyond “once a month”: Understanding the full menstrual cycle. Northeast Now.",
+    url: "https://nenow.in/opinion/beyond-once-a-month-understanding-the-full-menstrual-cycle.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das, M. (2025, September 21). Build teams for growth and innovation. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-build-teams-for-growth-and-innovation",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Khanna, P., & Das, M. (2025, August 6). Bedrotting or burnout? Blurred lines between rest and avoidance. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-bedrotting-or-burnout-blurred-lines-between-rest-and-avoidance",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Chandra, T., & Das, M. (2025, August 5). Rise of digital therapists: Can AI close India’s mental healthcare gap?Northeast Now.",
+    url: "https://nenow.in/opinion/rise-of-digital-therapists-can-ai-close-indias-mental-healthcare-gap.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, July 1). The hidden global asset: Uncovering the power of cultural intelligence. Northeast Now.",
+    url: "https://nenow.in/opinion/the-hidden-global-asset-uncovering-the-power-of-cultural-intelligence.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Swaika, D., & Das, M. (2025, June 23). The weight of caring. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-the-weight-of-caring",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das, M. (2025, June 22). Why people stop trying: The silent impact of unfair workplaces. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/why-people-stop-trying-the-silent-impact-of-unfair-workplaces",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Punjabi, S., & Das, M. (2025, June 21). The future of therapy: Is AI the answer for mental health? Northeast Now.",
+    url: "https://nenow.in/opinion/the-future-of-therapy-is-ai-the-answer-for-mental-health.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Arora, S., & Das, M. (2025, June 17). Digital exclusion: How “Chapri” and digital aesthetics reinforce caste hierarchies. Northeast Now.",
+    url: "https://nenow.in/opinion/digital-exclusion-how-chapri-and-digital-aesthetics-reinforce-caste-hierarchies.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das, M. (2025, June 8). Lazy, entitled, or misunderstood? The Gen Z work ethic debate. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/lazy-entitled-or-misunderstood-the-gen-z-work-ethic-debate",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, May 26). Social media influencers & mental health: The hidden toll. Northeast Now.",
+    url: "https://nenow.in/opinion/social-media-influencers-mental-health-the-hidden-toll.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das, M. (2025, May 15). JOMO: The joy of missing out and why it’s good for you. Northeast Now.",
+    url: "https://nenow.in/article/opinion/jomo-the-joy-of-missing-out-and-why-its-good-for-you/430790",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, May 11). Breaking tradition: Why single women are thriving and redefining relationships. Northeast Now.",
+    url: "https://nenow.in/article/opinion/breaking-tradition-why-single-women-are-thriving-and-redefining-relationships/429848",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, May 1). Role of male rage & misogyny in media. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/role-of-male-rage-misogyny-in-media",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., Yadav, N., & Das, M. (2025, April 27). Navigating emotional entanglements in workplaces. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/navigating-emotional-entanglements-in-workplaces",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Malik, A., & Das, M. (2025, April 24). Fauxductivity and desk bombing. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/fauxductivity-and-desk-bombing",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Kanchan, I., & Das, M. (2025, April 23). Beyond “leftover”: The rise of single women in India and fight against stigma. Northeast Now.",
+    url: "https://nenow.in/opinion/beyond-leftover-the-rise-of-single-women-in-india-and-fight-against-stigma.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Kapoor, P., & Das, M. (2025, April 20). AI in the workplace: How automation affects employee stress, skills, and job security. Northeast Now.",
+    url: "https://nenow.in/opinion/ai-in-the-workplace-how-automation-affects-employee-stress-skills-and-job-security.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, April 19). Doze dose: Resting for a younger brain. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/doze-dose-resting-for-a-younger-brain",
+    linkLabel: "Read article",
+  },
+
+
+
+  {
+    citation: "Pandey, A., & Das, M. (2025, April 18). Creating space: Supporting neurodivergent employees in the workplace. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/creating-space-supporting-neurodivergent-employees-in-workplace",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Grover, M., & Das, M. (2025, April 17). AI in mental health: Can chatbots truly support well-being? Northeast Now.",
+    url: "https://nenow.in/opinion/ai-in-mental-health-can-chatbots-truly-support-well-being.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Gupta, M., & Das, M. (2025, April 15). Beyond physical assault: How legal and social norms strip women of reproductive autonomy. Northeast Now.",
+    url: "https://nenow.in/opinion/beyond-physical-assault-how-legal-and-social-norms-strip-women-of-reproductive-autonomy.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das, M. (2025, March 26). Micro-retirement is reshaping work and well-being. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-micro-retirement-is-reshaping-work-and-well-being",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Negi, K., & Das, M. (2025, March 25). Desk-bombing in workplace: Pros, cons, and how to manage it. Northeast Now.",
+    url: "https://nenow.in/opinion/desk-bombing-in-workplace-pros-cons-and-how-to-manage-it.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Talloo, R., & Das, M. (2025, March 23). Yo Yo Honey Singh: Open fight with bipolar disorder. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/yo-yo-honey-singh-open-fight-with-bipolar-disorder",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, March 22). Loneliness: A never-ending epidemic. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/loneliness-a-never-ending-epidemic",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das, M. (2025, March 21). Revenge quitting: Why workers are retaliating & how to stop it. Northeast Now.",
+    url: "https://nenow.in/article/opinion/revenge-quitting-why-workers-are-retaliating-how-to-stop-it/418200",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Negi, K., & Das, M. (2025, March 20). Beyond the buzzword: Making DEI matter. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/beyond-the-buzzword-making-dei-matter",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Jain, S., & Das, M. (2025, March 16). Double duty: How digital workplace boosts (and burdens) moonlighting. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/double-duty-how-digital-workplace-boosts-and-burdens-moonlighting",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Malhotra, M., & Das, M. (2025, March 9). Life through rose-tinted glasses. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/life-through-rose-tinted-glasses",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M., & Shah, K. (2025, March 15). Toxic productivity: Is hustle culture ruining your productivity? Northeast Now.",
+    url: "https://nenow.in/health/toxic-productivity-is-hustle-culture-ruining-your-productivity.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, K., & Das, M. (2025, March 2). Why humour is our favourite coping mechanism. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/why-humour-is-our-favourite-coping-mechanism",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., & Das, M. (2025, February 28). The rise of conscious unbossing: Why Gen Z is redefining leadership. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/the-rise-of-conscious-unbossing-why-gen-z-is-redefining-leadership",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Mantry, V., & Das, M. (2025, February 27). Cultivate real connections. It works. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-cultivate-real-connections-it-works",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Malik, A., & Das, M. (2025, February 23). Smoke and mirrors: The rise of career catfishing in the age of digital deception. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/smoke-and-mirrors-the-rise-of-career-catfishing-in-the-age-of-digital-deception",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Singh, A., & Das, M. (2025, February 19). Toxicity of body standards. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-toxicity-of-body-standards",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Behrani, A., & Das, M. (2025, February 20). Workplace dress codes: Yay or nay? The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/workplace-dress-codes-yay-or-nay",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Kapoor, P., & Das, M. (2025, February 16). Dysmenorrhea: From folklore to pharmacy. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/dysmenorrhea-from-folklore-to-pharmacy",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Pandey, A., Kanchan, I., & Das, M. (2025, February 15). The rise of career catfishing among Gen Zs. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/the-rise-of-career-catfishing-among-gen-zs",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, February 9). From awareness to action: SCARF’s 40th anniversary. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/from-awareness-to-action-scarfs-40th-anniversary",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, February 11). Academic burnout, new standard of success. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-academic-burnout-new-standard-of-success",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Ratnaparke, S. A. R. V., & Das, M. (2025, February 7). A decades-old tale: Once a cartoon, always a cartoon! The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/a-decades-old-tale-once-a-cartoon-always-a-cartoon",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Gupta, M., & Das, M. (2025, January 31). The fame game: When the image replaces the individual. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/the-fame-game-when-the-image-replaces-the-individual",
+    linkLabel: "Read article",
+  },
+
+
+
+  {
+    citation: "Negi, K., & Das, M. (2025, January 19). Same sex? What’s that? Case for opening up marriage legalization in India. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/same-sex-whats-that-case-for-opening-up-marriage-legalization-in-india",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Nambiar, S., & Das, M. (2025, January 18). Rewind: 70 vs 90 hours workweek. Telangana Today.",
+    url: "https://telanganatoday.com/rewind-70-vs-90-hours-workweek",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., Arora, A., & Das, M. (2025, January 17). The education system uses inclusive language. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/the-education-system-uses-inclusive-language",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Khanna, P., & Das, M. (2025, January 17). The chaotic kernels of a popcorn brain. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-the-chaotic-kernels-of-a-popcorn-brain",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, M., & Das, M. (2025, January 12). Isolation to integration: Reimagining mental healthcare in India. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/isolation-to-integration-reimagining-mental-healthcare-in-india",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M., & Singh, A. (2025, January 5). The pill culture: Answer to modern-day problems. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/the-pill-culture-answer-to-modern-day-problems",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Mantry, V., & Das, M. (2024, November 17). Breaking the silence: The need for awareness and support for postpartum depression in India. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/breaking-the-silence-the-need-for-awareness-and-support-for-postpartum-depression-in-india",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Vemaraju, S., & Das, M. (2024, November 10). Navigating new normal: Future of work in post-pandemic world. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/navigating-new-normal-future-of-work-in-post-pandemic-world",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Singh, A., & Das, M. (2024, November 1). The new realities of work. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-the-new-realities-of-work",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Talloo, R., & Das, M. (2024, October 19). Mental healthcare in India. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/mental-healthcare-in-india",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Venugopal, R., & Das, M. (2024, October 10). Breaking the silence: The unspoken mental abuse of women at workplaces. The News Minute.",
+    url: "https://www.thenewsminute.com/voices/breaking-the-silence-the-unspoken-mental-abuse-of-women-at-workplaces",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Suri, T., & Das, M. (2024, October 6). Fostering employee well-being: The strategic impact of chief happiness officers. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/fostering-employee-well-being-the-strategic-impact-of-chief-happiness-officers",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Smitha, D., & Das, M. (2024, September 25). Redefining relationships. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-redefining-relationships",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, S., & Das, M. (2024, August 18). Love in the time of algorithms: India’s dating app saga. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/love-in-the-time-of-algorithms-indias-dating-app-saga",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Ponugoti, S., & Das, M. (2024, August 9). No baby onboard: The rising trend of child-free couples. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/no-baby-onboard-the-rising-trend-of-child-free-couples",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Dhillon, S., & Das, M. (2024, July 26). You don’t snooze, so you lose: Prioritizing sleep in the modern workplace. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/you-dont-snooze-so-you-lose-prioritizing-sleep-in-the-modern-workplace",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Mehra, M., & Das, M. (2024, August 4). Awws of the paws: The case of pet-friendly workplaces. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/awws-of-the-paws-the-case-of-pet-friendly-workplaces",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Deshmukh, I., & Das, M. (2024, July 14). The privilege of quiet quitting. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-the-privilege-of-quiet-quitting",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Garg, N., & Das, M. (2024, June 29). Post-pandemic investing: Risk or restraint. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/post-pandemic-investing-risk-or-restraint",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Deshpande, A., & Das, M. (2023, November 13). Caught in cancel culture. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-caught-in-cancel-culture",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M., & Devjani, B. (2023, November 16). Unraveling dark side of self-help culture. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/unraveling-dark-side-of-self-help-culture",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Malhotra, I., & Das, M. (2023, November 23). Rest is productive. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-rest-is-productive",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Natekar, K., & Das, M. (2023, November 25). Humanizing social media: Better late than never. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/humanizing-social-media-better-late-than-never",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://www.sentinelassam.com/editorial/the-implications-of-pain-catastrophizing-681073",
+    url: "https://www.sentinelassam.com/editorial/the-implications-of-pain-catastrophizing-681073",
+    linkLabel: "Read article",
+  },
+
+
+
+  {
+    citation: "Shah, S., Tripathi, A., & Das, M. (2023, December 20). Normalise singlehood for women. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-normalise-singlehood-for-women",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://www.sentinelassam.com/editorial/coping-with-burnout-682191",
+    url: "https://www.sentinelassam.com/editorial/coping-with-burnout-682191",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Anand, A., & Das, M. (2023, December 28). Quest for perfection. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-quest-for-perfection",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://thegraymatternews.com/article/authenticity-in-a-world-of-filtered-realities-by-dr-moitrayee-das-ishita-malhotra",
+    url: "https://thegraymatternews.com/article/authenticity-in-a-world-of-filtered-realities-by-dr-moitrayee-das-ishita-malhotra",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Tripathi, A., & Das, M. (2023, November 8). Impact of implicit bias on classroom dynamics and educational equity. The Hindu.",
+    url: "https://www.thehindu.com/education/impact-of-implicit-bias-on-classroom-dynamics-and-educational-equity/article67506079.ece",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Suri, T., & Das, M. (2023, October 10). Making workplaces truly welcoming. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-making-workplaces-truly-welcoming",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Deshpande, A., & Das, M. (2023, October 26). The role of personality in leadership. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/the-role-of-personality-in-leadership",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Malhotra, I., & Das, M. (2023, October 26). The overlooked superpower. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-the-overlooked-superpower",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Malhotra, I., & Das, M. (2023). Perfectionism: A tunnel vision of life and work. Business Manager.",
+    url: "https://bmhrmagazine.com/perfectionism-a-tunnel-vision-of-life-and-work/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M., & Gupta, A. (2023, September 24). The many faces of liberal arts education. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/editorial/the-many-faces-of-liberal-arts-education",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, S., & Das, M. (2023, September 17). Rewind: The Kota conundrum. Telangana Today.",
+    url: "https://telanganatoday.com/rewind-the-kota-conundrum",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Suri, T., & Das, M. (2023, September 7). Going beyond micro-rewards. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-going-beyond-micro-rewards",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Asad, Z., & Das, M. (2023, August 21). Diabetology management: A psychological perspective. Business Manager.",
+    url: "https://bmhrmagazine.com/diabetology-management-a-psychological-perspective/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "George, L., & Das, M. (2023, August 15). Memes, minds, musings. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-memes-minds-musings",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "George, L., & Das, M. (2023, August 8). Psychological approach to cancer pain. Deccan Herald.",
+    url: "https://www.deccanherald.com/opinion/psychological-approach-to-cancer-pain-2637988",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Sethi, T., & Das, M. (2023, August 2). Disconnected in digital era. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-disconnected-in-digital-era",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2023, July 21). Social isolation and loneliness. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/social-isolation-and-loneliness",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Asad, Z., & Das, M. (2023, July 13). Lack of adherence to insulin medication in Type 1 diabetes mellitus patients: What’s causing it? Business Manager.",
+    url: "https://bmhrmagazine.com/lack-of-adherence-to-insulin-medication-in-type-1-diabetes-mellitus-patients-whats-causing-it/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Gupta, A., & Das, M. (2023, July 1). Act it out and be well. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-act-it-out-and-be-well",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2022, December 28). New year resolution: To sleep well. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/new-year-resolution-to-sleep-well",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M., & Swaika, D. (2023, June 1). The new normal: Lessons learnt for educators during COVID-19. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/the-new-normal-lessons-learnt-for-educators-during-covid-19",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Mundhra, C., & Das, M. (2023, June 7). Teach mental health in schools. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-teach-mental-health-in-schools",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Dedhia, A., & Das, M. (2023, June 3). Job burnout: A cultural perspective. Know Your Town.",
+    url: "https://knowyourtown.in/job-burnout-a-cultural-perspective/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://www.dailypioneer.com/2023/columnists/communication-is-key-to-fighting-mental-health.html",
+    url: "https://www.dailypioneer.com/2023/columnists/communication-is-key-to-fighting-mental-health.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://www.lookaheadnow.com/a-good-nights-sleep-the-secret-to-a-successful-career/",
+    url: "https://www.lookaheadnow.com/a-good-nights-sleep-the-secret-to-a-successful-career/",
+    linkLabel: "Read article",
+  },
+
+
+
+  {
+    citation: "Srivastava, K., & Das, M. (2023, May 10). Neurodiversity in the workplace. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-neurodiversity-in-the-workplace",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Dedhia, A., & Das, M. (2023, April 20). Beating job burnout. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-beating-job-burnout",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Thombare, N., Chaudhary, S. R., & Das, M. (2023). Ageism at workplace. Business Manager.",
+    url: "https://www.businessmanager.in/ageism-at-workplace/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Tripathi, A., & Das, M. (2023, April 6). Make room for single women. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-make-room-for-single-women",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Madhu, P., Tripathi, A., & Das, M. (2023, March 28). HEIs and student suicides. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-heis-and-student-suicides",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "George, L., & Das, M. (2023, March 6). Food for thought: Fat’s not all bad. Deccan Herald.",
+    url: "https://www.deccanherald.com/opinion/food-for-thought-fat-s-not-all-bad-1196338.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, S., & Das, M. (2023, February 28). Marx and unpaid internships. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-marx-and-unpaid-internships",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Chaudhary, S. R., & Das, M. (2023). Feeling lonely at work? You are not alone. Business Manager.",
+    url: "https://bmhrmagazine.com/feeling-lonely-at-work-you-are-not-alone/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Sheth, R., & Das, M. (2023, February 9). Craving coffee? Listen to it. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-craving-coffee-listen-to-it",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Chaudhary, S. R., & Das, M. (2022, November 30). Work calls or work creeps? Telangana Today.",
+    url: "https://telanganatoday.com/opinion-work-calls-or-work-creeps",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Srivatsav, M., Lalka, F., & Das, M. (2022, November 3). Silent screams behind metallic bars. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-silent-screams-behind-metallic-bars",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Lalka, F., & Das, M. (2022, October 14). Every day is Mental Health Day. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-every-day-is-mental-health-day",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2022, September 15). Time to revamp work culture as people opt for quiet quitting. Deccan Herald.",
+    url: "https://www.deccanherald.com/opinion/time-to-revamp-work-culture-as-people-opt-for-quiet-quitting-1145188.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://www.dailypioneer.com/2022/sunday-edition/in-a-man---s-world.html",
+    url: "https://www.dailypioneer.com/2022/sunday-edition/in-a-man---s-world.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Desai, V., & Das, M. (2022, August 23). Mental health ‘app’solutely matters. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-mental-health-appsolutely-matters",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M., & Verdia, S. (2022, July 18). Inclusive practices in Psychology imperative. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-inclusive-practices-in-psychology-imperative",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "George, L., & Das, M. (2022, July 7). Sleep: An underrated superhero. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/sleep-an-underrated-superhero",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Shah, S., & Das, M. (2022, May 30). Social media and trolling: The targeting of women. Deccan Herald.",
+    url: "https://www.deccanherald.com/opinion/social-media-and-trolling-the-targeting-of-women-1113588.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Desai, V., & Das, M. (2022, March 23). The dangers of romanticising mental illnesses. LiveWire.",
+    url: "https://livewire.thewire.in/health/the-dangers-of-romanticising-mental-illnesses/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Goyal, M., & Das, M. (2022, May 12). Your identity is more than your job! Telangana Today.",
+    url: "https://telanganatoday.com/opinion-your-identity-is-more-than-your-job",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M., & George, L. (2022, March 24). Mental health application and first aid in schools. Psychology India Magazine.",
+    url: "https://psychology.net.in/mental-health-application-and-first-aid-in-schools/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2022, February 19). Mental health: More than just a buzzword. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/mental-health-more-than-just-a-buzzword",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2022, February 8). Living amid mental health crisis. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-living-amid-mental-health-crisis",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2021, November 19). Why do we need a mental health policy at the workplace? People Matters.",
+    url: "https://www.peoplematters.in/article/employee-engagement/why-do-we-need-a-mental-health-policy-at-the-workplace-31673",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Goyal, M., & Das, M. (2021, October 15). Time to talk mental health. Telangana Today.",
+    url: "https://telanganatoday.com/opinion-time-to-talk-mental-health",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2021, July 21). Musical earworms and sleep. Deccan Herald.",
+    url: "https://www.deccanherald.com/opinion/musical-earworms-and-sleep-1011049.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2021, June 4). ‘Revenge bedtime procrastination’: The story of our lives. LiveWire.",
+    url: "https://livewire.thewire.in/out-and-about/revenge-bedtime-procrastination-the-story-of-our-lives/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2021, January 5). Covid-somnia. Business Manager.",
+    url: "https://bmhrmagazine.com/covid-somnia.php/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2021). Millennials Reshaping the Workspace. Business Manager.",
+    url: "https://www.businessmanager.in/millennials-reshaping-the-workplace.php",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://poshan.outlookindia.com/story/poshan-news-trouble-sleeping-heres-why-you-should-worry/380065",
+    url: "https://poshan.outlookindia.com/story/poshan-news-trouble-sleeping-heres-why-you-should-worry/380065",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2021, February 24). Dealing with mental-health challenges in 2021. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/dealing-with-mental-health-challenges-in-2021",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2021, May 1). Neither Depressed nor Flourished. The Sentinel.",
+    url: "https://www.sentinelassam.com/editorial/neither-depressed-nor-flourished-maybe-its-languishing-536356",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2021, February 27). Media and mental health. The Sentinel.",
+    url: "https://www.sentinelassam.com/more-news/life/media-and-mental-health",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://www.northeasttoday.in/2021/03/08/media-and-mental-health/",
+    url: "https://www.northeasttoday.in/2021/03/08/media-and-mental-health/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2020, August 27). Why period leave is an empowering idea. Deccan Herald.",
+    url: "https://www.deccanherald.com/opinion/why-period-leave-is-an-empowering-idea",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2020, August 25). Domestic abuse and Covid-19: The rising cases of women fighting multiple battles. NorthEast Now.",
+    url: "https://nenow.in/opinion/domestic-abuse-and-covid-19-the-rising-cases-of-women-fighting-multiple-battles-2.html",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2020, May 9). ‘Compassion fatigue’ in times of COVID-19? People Matters.",
+    url: "https://www.peoplematters.in/blog/life-at-work/compassion-fatigue-in-times-of-covid-19-25616",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2020, April 18). Faking Wellness at Workplaces. People Matters.",
+    url: "https://www.peoplematters.in/blog/life-at-work/faking-wellness-at-workplace-25365",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2019, November 30). Why Are We Guilty of Taking a Break. People Matters.",
+    url: "https://www.peoplematters.in/article/life-at-work/why-are-we-guilty-of-taking-a-break-23912",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2019, September 28). How much are your employees sleeping? People Matters.",
+    url: "https://www.peoplematters.in/blog/others/how-much-are-your-employees-sleeping-23262",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2019, October 10). Sleep-deprived employees: Organizations must ensure work-life balance. People Matters.",
+    url: "https://www.peoplematters.in/article/wellness/sleep-deprived-employees-organizations-must-ensure-work-life-balance-16556",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2019, March 7). Understanding the role of trainers in empowering the employees. People Matters.",
+    url: "https://www.peoplematters.in/article/employee-engagement/understanding-the-role-of-trainers-in-empowering-the-employees-16125",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2017, October 23). The connection between ‘sleep’ and ‘leadership’. HRKatha.",
+    url: "https://www.hrkatha.com/opinion/the-connection-between-sleep-and-leadership/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2020, October 1). Period leaves: Yay or nay? Countercurrents.",
+    url: "https://countercurrents.org/2020/10/period-leaves-yay-or-nay/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "https://www.businessmanager.in/current-topics/168/are-video-calls-taking-over-our-lives",
+    url: "https://www.businessmanager.in/current-topics/168/are-video-calls-taking-over-our-lives",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2019, September 20). Why do we need the menstrual leave policy in India? Feminism in India.",
+    url: "https://feminisminindia.com/2019/09/20/need-menstrual-leave-policy-india/",
+    linkLabel: "Read article",
+  },
+  {
+    citation: "Das, M. (2019, January 10). Sexism with Karan: Karan Johar and his misogynistic guests. Youth Ki Awaaz.",
+    url: "https://www.youthkiawaaz.com/2019/01/karan-johar-and-his-misogynistic-guests-sexism-with-karan/",
+    linkLabel: "Read article",
+  },
+
+
+
+
+
+
+      
+      
     ],
   },
 ];

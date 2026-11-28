@@ -1,4 +1,4 @@
-import { BriefcaseBusiness, FileText, Landmark, Mail, MapPin, Phone } from "lucide-react";
+import { BriefcaseBusiness, Landmark, Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
 
 export default function HomeFooter() {
@@ -145,21 +145,6 @@ export default function HomeFooter() {
       </span>
     </a>
 
-    {/* Curriculum Vitae */}
-    <a
-      href="#"
-      className="group flex items-center gap-3 text-base text-slate-400 transition-colors hover:text-white"
-    >
-      <span className="flex h-10 w-10 items-center justify-center border border-slate-700 text-slate-400 transition-colors duration-200 group-hover:border-blue-600 group-hover:bg-blue-600/10 group-hover:text-blue-500">
-        <FileText size={16} strokeWidth={1.6} aria-hidden="true" />
-      </span>
-      <span className="transition-colors duration-200 group-hover:text-white">
-        Curriculum Vitae
-      </span>
-      <span className="ml-auto text-slate-600 transition-colors duration-200 group-hover:text-slate-300">
-        ↗
-      </span>
-    </a>
   </div>
 </div>
         </div>

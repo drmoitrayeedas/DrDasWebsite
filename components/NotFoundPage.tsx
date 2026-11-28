@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { BriefcaseBusiness, Landmark, Search } from "lucide-react";
+import Link from "next/link";
 
 import Navigation from "./Navigation";
 
@@ -183,6 +184,33 @@ export default function NotFoundPage() {
                 <p className="mt-5 max-w-sm text-base leading-7 text-slate-400">
                   Research · Teaching · Outreach
                 </p>
+
+                <div className="mt-3">
+                  <Link
+                    href="/privacy-policy"
+                    className="text-sm font-light text-slate-400 underline transition-colors hover:text-white"
+                  >
+                    Privacy Policy
+                  </Link>
+                  <span className="mx-2 text-slate-600" aria-hidden="true">
+                    ·
+                  </span>
+                  <Link
+                    href="/terms"
+                    className="text-sm font-light text-slate-400 underline transition-colors hover:text-white"
+                  >
+                    Terms of Use
+                  </Link>
+                  <span className="mx-2 text-slate-600" aria-hidden="true">
+                    ·
+                  </span>
+                  <Link
+                    href="/cookie-policy"
+                    className="text-sm font-light text-slate-400 underline transition-colors hover:text-white"
+                  >
+                    Cookie Policy
+                  </Link>
+                </div>
               </div>
 
               <div>
@@ -278,70 +306,40 @@ export default function NotFoundPage() {
                     href="https://www.linkedin.com/in/dr-moitrayee-das-she-her-25ba5b55/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-3 text-base text-slate-300 transition-colors hover:text-white"
+                    className="group flex items-center gap-3 text-base text-slate-400 transition-colors duration-200 hover:text-white"
                   >
-                    <span className="flex h-10 w-10 items-center justify-center border border-slate-700 transition-colors hover:border-blue-700">
+                    <span className="flex h-10 w-10 items-center justify-center border border-slate-700 text-slate-400 transition-colors duration-200 group-hover:border-blue-600 group-hover:bg-blue-600/10 group-hover:text-blue-500">
                       <BriefcaseBusiness
                         size={18}
                         strokeWidth={1.8}
-                        className="text-slate-300 transition-colors hover:text-blue-400"
+                        aria-hidden="true"
                       />
                     </span>
 
-                    <span>LinkedIn</span>
+                    <span className="transition-colors duration-200 group-hover:text-white">LinkedIn</span>
 
-                    <span className="ml-auto text-slate-600">↗</span>
+                    <span className="ml-auto text-slate-600 transition-colors duration-200 group-hover:text-slate-300">↗</span>
                   </a>
 
                   <a
                     href="https://www.flame.edu.in/faculty/moitrayee-das"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-3 text-base text-slate-300 transition-colors hover:text-white"
+                    className="group flex items-center gap-3 text-base text-slate-400 transition-colors duration-200 hover:text-white"
                   >
-                    <span className="flex h-10 w-10 items-center justify-center border border-slate-700 transition-colors hover:border-blue-700">
+                    <span className="flex h-10 w-10 items-center justify-center border border-slate-700 text-slate-400 transition-colors duration-200 group-hover:border-blue-600 group-hover:bg-blue-600/10 group-hover:text-blue-500">
                       <Landmark
                         size={18}
                         strokeWidth={1.8}
-                        className="text-slate-300 transition-colors hover:text-blue-400"
+                        aria-hidden="true"
                       />
                     </span>
 
-                    <span>FLAME University</span>
+                    <span className="transition-colors duration-200 group-hover:text-white">FLAME University</span>
 
-                    <span className="ml-auto text-slate-600">↗</span>
+                    <span className="ml-auto text-slate-600 transition-colors duration-200 group-hover:text-slate-300">↗</span>
                   </a>
 
-                  <a
-                    href="#"
-                    className="flex items-center gap-3 text-base text-slate-300 transition-colors hover:text-white"
-                  >
-                    <span className="flex h-10 w-10 items-center justify-center border border-slate-700">
-                      <svg
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="1.6"
-                        className="h-4 w-4"
-                        aria-hidden="true"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M6 3.5h8l4 4v13H6v-17Z"
-                        />
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          d="M14 3.5v4h4M9 12h6M9 15.5h6"
-                        />
-                      </svg>
-                    </span>
-
-                    <span>Curriculum Vitae</span>
-
-                    <span className="ml-auto text-slate-600">↗</span>
-                  </a>
                 </div>
               </div>
             </div>
