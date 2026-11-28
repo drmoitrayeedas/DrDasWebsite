@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   title: "Dr. Moitrayee Das | Psychology",
   description:
     "Academic portfolio of Dr. Moitrayee Das, Assistant Professor of Psychology at FLAME University.",
+  verification: {
+    google: "V7paBq_uxk18F22jWQTVsZJNmRNVcodq7HjgWoK-1iw",
+  },
   icons: {
     icon: "/images/9.png",
   },
