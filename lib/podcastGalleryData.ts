@@ -93,7 +93,7 @@ export const podcastEpisodes: PodcastEpisode[] = [
     destinationUrl: "https://www.youtube.com/live/FljyaVOyA3Y",
     destinationLabel: "Watch on YouTube",
     orientation: "landscape",
-    thumbnail: "/images/podcast/h (1).jpg",
+    thumbnail: "/images/podcast/h (5).jpg",
   },
   {
     id: 7,

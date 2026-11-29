@@ -25,6 +25,12 @@ const pressArticles: PressArticle[] = [
     url: "https://hr.economictimes.indiatimes.com/news/workplace-4-0/workplace-ikigai/walking-into-the-void-when-even-a-penguin-appears-to-withdraw/128871354",
   },
   {
+    publisher: "India Today",
+    title: "Quitting life at 9: What does it say about our mental health?",
+    date: "Nov 24, 2025",
+    url: "https://www.indiatoday.in/health/story/quitting-life-at-9-what-does-mental-health-student-suicide-india-2825051-2025-11-24",
+  },
+  {
     publisher: "The Hindu",
     title: "Impact of implicit bias on classroom dynamics and educational equity",
     date: "Nov 8, 2023",

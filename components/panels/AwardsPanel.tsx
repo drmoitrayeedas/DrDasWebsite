@@ -5,13 +5,15 @@ import { awards } from "@/lib/awardsData";
 
 const awardImages = [
   "/images/awards/A (1).webp",
-  "/images/awards/A (2).webp",
+    "/images/awards/A (9).jpg",
+"/images/awards/A (2).webp",
   "/images/awards/A (3).webp",
   "/images/awards/A (4).webp",
   "/images/awards/A (5).webp",
   "/images/awards/A (6).webp",
   "/images/awards/A (7).webp",
   "/images/awards/A (8).webp",
+  "/images/awards/A (10).jpg",
 ];
 
 export default function AwardsPanel() {
@@ -179,6 +181,8 @@ export default function AwardsPanel() {
   "/images/awards/A (6).webp",
   "/images/awards/A (7).webp",
   "/images/awards/A (8).webp",
+  "/images/awards/A (9).jpg",
+  "/images/awards/A (10).jpg",
   ].map((src, index) => (
     <div
       key={src}

@@ -222,7 +222,8 @@ export default function InvitedTalksPanel() {
   "images/invited-talks/I T (12).webp",
   "images/invited-talks/I T (13).webp",
   "images/invited-talks/I T (14).webp",
-  "images/invited-talks/I T (15).webp"
+  "images/invited-talks/I T (15).webp",
+  "images/invited-talks/I T (19).jpg",
 
     ].map((src, index) => (
       <div
